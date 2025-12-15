@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+transformers
+moviepy
+openai-whisper
+opencv-python
+scikit-learn
+pandas
+numpy
+tqdm
+librosa
+soundfile

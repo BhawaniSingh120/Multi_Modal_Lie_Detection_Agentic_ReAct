@@ -1,0 +1,21 @@
+# Data
+raw_data/
+raw_dat/
+processed_data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# System / IDE
+.gemini/
+.DS_Store
+*.pth
+
+# Large Files
+src/models/text_model.pth
+
+# Logs & temp scripts
+session.log
+make_notebooks.py
